@@ -1,0 +1,61 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>LockedIn</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="brand">
+                <span class="brand-icon">🌿</span>
+                <h1>lockedin</h1>
+            </div>
+
+            <div class="user-stats">
+                <span id="xp-display">0 XP</span>
+            </div>
+        </header>
+
+        <main class="container">
+            <section class="welcome">
+                <p class="subtitle">A LITTLE PROGRESS, EVERY DAY</p>
+                <h2>Make yourself at home.</h2>
+                <p>Your garden grows as you do.</p>
+            </section>
+
+            <section class="timer-section">
+                <div class="timer-mode" id="timer-mode">
+                    Lock In Time
+                </div>
+
+                <div class="timer" id="timer">
+                    25:00
+                </div>
+
+                <div class="timer-controls">
+                    <button id="start-btn">Start focusing</button>
+                    <button id="reset-btn">Reset</button>
+                </div>
+
+                <div class="timer-modes">
+                    <button data-time="25">Lock In</button>
+                    <button data-time="5">Short Break</button>
+                    <button data-time="15">Long Break</button>
+                </div>
+            </section>
+
+            <section class="garden-section">
+                <h2>Your Garden 🌱</h2>
+                <div id="garden">
+                    <p>Your first little seed is waiting to grow</p>
+                </div>
+            </section>
+        </main>
+
+      <script src="js/storage.js"></script>
+      <script src="js/timer.js"></script>
+      <script src="js/garden.js"></script>
+      <script src="app.js"></script>  
+    </body>
+</html>
